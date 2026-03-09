@@ -1,16 +1,14 @@
 ## Hi there 👋
+# I am Radhe S 👋
 
-<!--
-**Radhe-S/Radhe-S** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 2nd year AIML student  
+💻 Python & Java  
+🧠 Interested in Artificial Intelligence and Machine Learning and Problem Solving  
 
-Here are some ideas to get you started:
+## 🔨 Currently Working On
+- Duality AI Challenge — YOLO-based object detection model for a simulated space station environment
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Goals
+- Build more real-world projects
+- Go deeper into AI/ML
+- Contribute to collaborative tech projects
